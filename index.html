@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カフェインの教科書 | The Truth of Caffeine</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        main: '#5E88A6',
+                        dark: '#1d1d1f',
+                        lightgray: '#f5f5f7',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            color: #1d1d1f;
+            background-color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .glass-header {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #1d1d1f 0%, #5E88A6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 glass-header border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="font-bold tracking-wider text-sm text-gray-800">カフェインの教科書</div>
+            <nav class="hidden md:flex space-x-8 text-xs font-medium text-gray-500">
+                <a href="#about" class="hover:text-main transition">概要</a>
+                <a href="#pros-cons" class="hover:text-main transition">メリット・デメリット</a>
+                <a href="#target" class="hover:text-main transition">適性</a>
+                <a href="#rules" class="hover:text-main transition">正しい付き合い方</a>
+            </nav>
+            <a href="#rules" class="text-xs bg-main text-white px-4 py-2 rounded-full hover:bg-opacity-90 transition shadow-sm">
+                摂取ルールを見る
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-40 pb-24 px-6 text-center bg-lightgray flex flex-col items-center justify-center min-h-[80vh]">
+        <div data-aos="fade-up" data-aos-duration="1000">
+            <h2 class="text-main font-semibold tracking-widest text-sm mb-4">THE TEXTBOOK OF CAFFEINE</h2>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-gradient leading-tight">
+                正しく使えば、薬。<br>
+                誤って使えば、毒。
+            </h1>
+            <p class="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto mb-10 leading-relaxed">
+                カフェインは単なる嗜好品ではありません。心身に強い影響を与える「薬物」です。脳を守る味方にするか、脳を破壊する原因にするかは、あなたの使い方次第です。
+            </p>
+            <a href="#about" class="inline-flex items-center justify-center text-main font-medium hover:underline underline-offset-4">
+                真実を知る
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 px-6 max-w-4xl mx-auto text-center">
+        <div data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-12">世界で最も親しまれている「薬物」</h2>
+            <p class="text-gray-600 mb-8 leading-relaxed text-left md:text-center md:text-lg">
+                カフェインは中枢神経系を刺激する成分です。コーヒー、お茶、エナジードリンクだけでなく、チョコレートや風邪薬にも含まれています。<br><br>
+                実は、アルコール、ニコチンと並ぶ<strong class="text-dark">「最悪の薬物ビッグ3」</strong>の一つとされ、2004年までは国際スポーツ大会で<strong class="text-main">禁止薬物</strong>に指定されていました。「合法・常用性・依存性」を備えた、非常に身近で強力な成分なのです。
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mt-8">
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-600">☕ コーヒー</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-600">🍵 緑茶・紅茶</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-600">⚡ エナジードリンク</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-600">🍫 カカオ豆</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pros & Cons Section -->
+    <section id="pros-cons" class="py-32 px-6 bg-lightgray">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">メリットとデメリット</h2>
+                <p class="text-gray-500">カフェインがもたらす、相反する2つの側面。</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Pros -->
+                <div class="bg-white rounded-3xl p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)]" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-blue-50 text-main rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">メリット（薬）</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-main mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <div>
+                                <span class="font-bold block">覚醒作用と集中力向上</span>
+                                <span class="text-sm text-gray-500">単純作業や反復作業、素早い動作に有効。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-main mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <div>
+                                <span class="font-bold block">運動パフォーマンス向上</span>
+                                <span class="text-sm text-gray-500">特に長距離・持久系スポーツの後半で絶大な効果。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-main mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <div>
+                                <span class="font-bold block">認知機能の向上・病気リスク低減</span>
+                                <span class="text-sm text-gray-500">認知症予防、死亡率の低下、一部のがんリスク低減など長期的な健康効果。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-main mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <div>
+                                <span class="font-bold block">ダイエット効果</span>
+                                <span class="text-sm text-gray-500">交感神経刺激による短期的な脂肪分解の促進。</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Cons -->
+                <div class="bg-white rounded-3xl p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)]" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-red-50 text-red-500 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">デメリット（毒）</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-red-400 mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                            <div>
+                                <span class="font-bold block">睡眠障害</span>
+                                <span class="text-sm text-gray-500">入眠の遅れ、睡眠効率低下、総睡眠時間の短縮。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-red-400 mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                            <div>
+                                <span class="font-bold block">自律神経への負担・疲労の隠蔽</span>
+                                <span class="text-sm text-gray-500">心拍数・血圧上昇、不安感。疲労感を隠し、慢性疲労や慢性痛の根本原因に。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-red-400 mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                            <div>
+                                <span class="font-bold block">クリエイティビティの低下</span>
+                                <span class="text-sm text-gray-500">焦燥感や不安感が増大し、創造性や複雑な判断が必要な作業には逆効果。</span>
+                            </div>
+                        </li>
+                         <li class="flex items-start">
+                            <svg class="w-5 h-5 text-red-400 mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                            <div>
+                                <span class="font-bold block">依存性と消化器系へのダメージ</span>
+                                <span class="text-sm text-gray-500">急な中断による頭痛（離脱症状）、胃酸過多による胃もたれ。</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section id="target" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-16 text-center" data-aos="fade-up">あなたはカフェインに耐えられるか？</h2>
+            
+            <div class="flex flex-col md:flex-row gap-8">
+                <!-- Recommended -->
+                <div class="flex-1 border border-gray-200 rounded-3xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up">
+                    <h3 class="text-xl font-bold mb-6 text-center text-main border-b border-gray-100 pb-4">勧められる人</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-center"><span class="mr-2 text-green-500">✓</span> 睡眠障害がない (6~8時間熟睡できる)</li>
+                        <li class="flex items-center"><span class="mr-2 text-green-500">✓</span> 慢性的な疲労感やメンタルの不調がない</li>
+                        <li class="flex items-center"><span class="mr-2 text-green-500">✓</span> 単純作業の仕事をしている</li>
+                        <li class="flex items-center"><span class="mr-2 text-green-500">✓</span> 認知機能の低下を感じている</li>
+                        <li class="flex items-center"><span class="mr-2 text-green-500">✓</span> 長距離スポーツなどでパフォーマンスを上げたい</li>
+                    </ul>
+                </div>
+
+                <!-- Not Recommended -->
+                <div class="flex-1 border border-gray-200 rounded-3xl p-8 hover:shadow-lg transition-all duration-300 bg-gray-50" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-6 text-center text-gray-800 border-b border-gray-200 pb-4">勧められない人</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-center"><span class="mr-2 text-red-400">×</span> 睡眠障害がある</li>
+                        <li class="flex items-center"><span class="mr-2 text-red-400">×</span> 慢性疲労、慢性痛、メンタル不調がある</li>
+                        <li class="flex items-center"><span class="mr-2 text-red-400">×</span> 胃に問題がある</li>
+                        <li class="flex items-center"><span class="mr-2 text-red-400">×</span> 創造性が必要な仕事をしている</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center mt-10 text-gray-500 text-sm" data-aos="fade-in">※カフェインの高刺激に耐えられる健康な人のみが、メリットを享受できます。</p>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="rules" class="py-32 px-6 bg-dark text-white rounded-t-[3rem] md:rounded-t-[5rem]">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">正しい摂取方法</h2>
+                <p class="text-gray-400">脳を守るための、絶対的なルール。</p>
+            </div>
+
+            <div class="bg-white/10 rounded-3xl p-8 md:p-12 backdrop-blur-sm mb-12" data-aos="fade-up">
+                <h3 class="text-xl font-bold mb-2 text-center">摂取の目安量</h3>
+                <p class="text-3xl font-bold text-center text-main mb-6">体重1kgあたり 3〜6mg</p>
+                <div class="text-sm text-gray-300 text-center max-w-lg mx-auto">
+                    <p>例：体重60kgの場合（約180〜360mg）</p>
+                    <p class="mt-2 text-white">コーヒーなら 2〜4杯 (150ml/杯)<br>緑茶なら 6〜12杯 (150ml/杯)<br>エナジードリンクなら 2〜4本 (250ml/本)</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Rule 1 -->
+                <div class="flex items-start" data-aos="fade-up">
+                    <div class="text-main font-bold text-2xl mr-4 opacity-80">01</div>
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">起床直後は飲まない</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">ホルモンの適切な分泌を乱すため、起床して<strong class="text-white font-medium">90分〜2時間</strong>経ってから飲みましょう。</p>
+                    </div>
+                </div>
+                <!-- Rule 2 -->
+                <div class="flex items-start" data-aos="fade-up" data-aos-delay="50">
+                    <div class="text-main font-bold text-2xl mr-4 opacity-80">02</div>
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">食後に飲む（空腹時は避ける）</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">空腹時に飲むとストレスホルモンを急上昇させてしまいます。</p>
+                    </div>
+                </div>
+                <!-- Rule 3 -->
+                <div class="flex items-start" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-main font-bold text-2xl mr-4 opacity-80">03</div>
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">門限は「14時まで」</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">睡眠の質を守るため、昼食後のコーヒー（14時頃まで）を1日の最後にしましょう。</p>
+                    </div>
+                </div>
+                <!-- Rule 4 -->
+                <div class="flex items-start" data-aos="fade-up" data-aos-delay="150">
+                    <div class="text-main font-bold text-2xl mr-4 opacity-80">04</div>
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">1日2〜3杯まで</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">ペットボトル(500ml)のお茶は1本で上限に達します。チョコや紅茶などとの合算に注意。</p>
+                    </div>
+                </div>
+                <!-- Rule 5 -->
+                <div class="flex items-start" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-main font-bold text-2xl mr-4 opacity-80">05</div>
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">糖質との組み合わせを避ける</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">砂糖と同時に摂取すると血糖値が急上昇し、脳や心臓に多大なストレスを及ぼします（エナドリ・コーラは特に注意）。</p>
+                    </div>
+                </div>
+                <!-- Rule 6 -->
+                <div class="flex items-start" data-aos="fade-up" data-aos-delay="250">
+                    <div class="text-main font-bold text-2xl mr-4 opacity-80">06</div>
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">運転の眠気覚ましには使わない</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">睡眠不足時の運転パフォーマンスはカフェインでは改善しません。気分だけが良くなり、より危険な運転に繋がります。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 p-6 border border-white/20 rounded-2xl text-center" data-aos="fade-in">
+                <p class="text-sm text-gray-300">
+                    ※スポーツパフォーマンス向上が目的の場合：<br>効果を発揮させたい45〜60分前に体重あたり3mg程度（コーヒー2杯程度）を摂取。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-center py-12 border-t border-white/10">
+        <p class="text-gray-400 text-sm mb-4 max-w-2xl mx-auto px-6 leading-relaxed">
+            多くの方は嗜好品だと思って摂取しているため、カフェインのせいで体調が悪くなっていることに気付きにくく、非常に厄介な存在です。<br>推奨摂取方法を守り、カフェインを「味方」につけましょう。
+        </p>
+        <div class="text-main font-bold tracking-widest text-xs mt-8">CAFFEINE TEXTBOOK</div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // アニメーションの初期化
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+</body>
+</html>
